@@ -1,0 +1,21 @@
+{
+  "suites": [
+    {
+      "suite": "session_evaluation",
+      "command": "python -B -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "tests": 6,
+      "output": "test_corner_scoring_aligns_flips_and_intrinsic_errors_have_explicit_units (test_session_evaluation.SessionCalibrationTests.test_corner_scoring_aligns_flips_and_intrinsic_errors_have_explicit_units) ... ok\ntest_ground_truth_is_not_used_and_rejected_views_do_not_enter_fit (test_session_evaluation.SessionCalibrationTests.test_ground_truth_is_not_used_and_rejected_views_do_not_enter_fit) ... ok\ntest_insufficient_views_produce_no_invented_intrinsics (test_session_evaluation.SessionCalibrationTests.test_insufficient_views_produce_no_invented_intrinsics) ... ok\ntest_real_session_exports_every_overlay_even_if_no_fit_is_possible (test_session_evaluation.SessionCalibrationTests.test_real_session_exports_every_overlay_even_if_no_fit_is_possible) ... [real] 1/2 frame.jpg: model_calibration_invalid\n[real] 2/2 frame.png: model_calibration_invalid\nok\ntest_recovers_intrinsics_and_reports_pointwise_reprojection_rms (test_session_evaluation.SessionCalibrationTests.test_recovers_intrinsics_and_reports_pointwise_reprojection_rms) ... ok\ntest_synthetic_session_uses_only_annotation_list_and_can_be_renamed (test_session_evaluation.SessionCalibrationTests.test_synthetic_session_uses_only_annotation_list_and_can_be_renamed) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.105s\n\nOK\n"
+    },
+    {
+      "suite": "datagen",
+      "command": "python -B -m unittest discover -s datagen -p 'test_*.py' -v",
+      "exit_code": 0,
+      "tests": 15,
+      "output": "test_complete_runner_and_standard_manager_with_fixture_workers (test_datagen.CollectionRunnerTests.test_complete_runner_and_standard_manager_with_fixture_workers) ... ok\ntest_default_plan_is_50_sessions_each_without_creating_output (test_datagen.CollectionRunnerTests.test_default_plan_is_50_sessions_each_without_creating_output) ... ok\ntest_failure_is_recorded_and_stops_the_next_dataset (test_datagen.CollectionRunnerTests.test_failure_is_recorded_and_stops_the_next_dataset) ... ok\ntest_impulse_probability_and_zero_noise_identity (test_datagen.SensorNoiseTests.test_impulse_probability_and_zero_noise_identity) ... ok\ntest_noise_seed_reproducibility_and_frame_variation (test_datagen.SensorNoiseTests.test_noise_seed_reproducibility_and_frame_variation) ... ok\ntest_sensor_fixed_offsets_stay_constant_between_frames (test_datagen.SensorNoiseTests.test_sensor_fixed_offsets_stay_constant_between_frames) ... ok\ntest_super_measurably_increases_noise (test_datagen.SensorNoiseTests.test_super_measurably_increases_noise) ... ok\ntest_dry_run_and_argument_validation (test_extreme_defocus_cli.DefocusCliTests.test_dry_run_and_argument_validation) ... ok\ntest_worker_arguments_merge_annotations_and_existing_data_guard (test_extreme_defocus_cli.DefocusCliTests.test_worker_arguments_merge_annotations_and_existing_data_guard) ... ok\ntest_all_preset_endpoints_produce_finite_correct_strength (test_extreme_defocus_config.DefocusConfigTests.test_all_preset_endpoints_produce_finite_correct_strength) ... ok\ntest_enhanced_is_a_small_increase_and_scale_takes_effect (test_extreme_defocus_config.DefocusConfigTests.test_enhanced_is_a_small_increase_and_scale_takes_effect) ... ok\ntest_impossible_far_solution_keeps_requested_strength (test_extreme_defocus_config.DefocusConfigTests.test_impossible_far_solution_keeps_requested_strength) ... ok\ntest_invalid_or_out_of_range_parameters_fail (test_extreme_defocus_config.DefocusConfigTests.test_invalid_or_out_of_range_parameters_fail) ... ok\ntest_known_near_focus_solution (test_extreme_defocus_config.DefocusConfigTests.test_known_near_focus_solution) ... ok\ntest_valid_far_focus_is_preserved (test_extreme_defocus_config.DefocusConfigTests.test_valid_far_focus_is_preserved) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 2.370s\n\nOK\n"
+    }
+  ],
+  "total_tests": 21,
+  "passed": 21,
+  "skipped": 0
+}

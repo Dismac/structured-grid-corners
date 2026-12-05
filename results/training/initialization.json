@@ -1,0 +1,6 @@
+{
+  "migration": null,
+  "new_tensors": [],
+  "shared_tensors_loaded": 198,
+  "checkpoint": "checkpoints/initialization.pt"
+}

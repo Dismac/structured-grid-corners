@@ -1,0 +1,30 @@
+[
+  {
+    "path": "datagen/textures/blue-wall-background.jpg",
+    "source_sha256": "9bd05a4ed326d5500ff2c4bf260d616bf7ac5b3eb877cb1c6a946b99ad25b8ad",
+    "released_sha256": "9bd05a4ed326d5500ff2c4bf260d616bf7ac5b3eb877cb1c6a946b99ad25b8ad",
+    "metadata_preserved": true,
+    "distribution_authorized": true
+  },
+  {
+    "path": "datagen/textures/white-paper-background.jpg",
+    "source_sha256": "f5decf55ab4dfe3fc3c70000016efacb9eac94abf762623099be14e6d8ccb484",
+    "released_sha256": "f5decf55ab4dfe3fc3c70000016efacb9eac94abf762623099be14e6d8ccb484",
+    "metadata_preserved": true,
+    "distribution_authorized": true
+  },
+  {
+    "path": "datagen/textures/oak-wood-texture-design-background.jpg",
+    "source_sha256": "cf2eda02900caa66938079325ed1357f0693a17b5f1b36b8592b10e85392305d",
+    "released_sha256": "cf2eda02900caa66938079325ed1357f0693a17b5f1b36b8592b10e85392305d",
+    "metadata_preserved": true,
+    "distribution_authorized": true
+  },
+  {
+    "path": "datagen/textures/grunge-wall-texture.jpg",
+    "source_sha256": "cfcd4de141163cf2256b717b0320c95fbbf44c545dc997b90f5505ec47aae2f5",
+    "released_sha256": "cfcd4de141163cf2256b717b0320c95fbbf44c545dc997b90f5505ec47aae2f5",
+    "metadata_preserved": true,
+    "distribution_authorized": true
+  }
+]

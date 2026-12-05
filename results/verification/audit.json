@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "files": 144,
+    "python_syntax_checked": 43,
+    "json_parsed": 23,
+    "checkpoints_loaded": 2,
+    "image_metadata_checked": 59,
+    "numpy_archives_checked": 1
+  },
+  "findings": [],
+  "scope": "Heuristic content and metadata scan; original third-party texture credits are preserved."
+}

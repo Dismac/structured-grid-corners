@@ -1,0 +1,31 @@
+{
+  "torch": "2.11.0+cu128",
+  "device": "cuda",
+  "cuda_runtime": "12.8",
+  "parameters": 199943,
+  "coarse_head": "heatmap_grid",
+  "refinement_head": "geometry",
+  "board_aware": true,
+  "line_aware": true,
+  "board_origin_search": true,
+  "topology_aware": true,
+  "evidence_aware": true,
+  "optimizer_groups": [
+    {
+      "name": "inherited",
+      "lr": 1e-06,
+      "parameter_tensors": 179,
+      "parameters": 190268
+    },
+    {
+      "name": "new_heads",
+      "lr": 0.0005,
+      "parameter_tensors": 18,
+      "parameters": 9675
+    }
+  ],
+  "train_images": 6000,
+  "val_images": 1500,
+  "split_mode": "combined_existing_geometry_linked_session_splits",
+  "gpu": "NVIDIA GeForce RTX 5060 Ti"
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "inherited",
+    "lr": 1e-06,
+    "parameter_tensors": 179,
+    "parameters": 190268
+  },
+  {
+    "name": "new_heads",
+    "lr": 0.0005,
+    "parameter_tensors": 18,
+    "parameters": 9675
+  }
+]

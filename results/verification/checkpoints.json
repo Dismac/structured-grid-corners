@@ -1,0 +1,20 @@
+[
+  {
+    "path": "checkpoints/best.pt",
+    "source_sha256": "1fafa8a1c6539485a9669da86f7167926935a24b82d6912f27204e7ce413e2ad",
+    "released_sha256": "c65d0c91f3d4fb5d9f178b97638fe0bc15bfd9f546b1dbbc74827f4be953fef2",
+    "tensors_equal": 791,
+    "epoch": 1,
+    "pipeline_revision": "topology_evidence_v06",
+    "split_metadata_migrated": true
+  },
+  {
+    "path": "checkpoints/initialization.pt",
+    "source_sha256": "cfaa067691f808b6f4218f3e8bb12096ebf7efa321a75626b6229124c3bcbe24",
+    "released_sha256": "1f64ab4ea4a1fbaef16f9810f9b00bf2942616fed936b48f16726d8e384bcf3e",
+    "tensors_equal": 198,
+    "epoch": 0,
+    "pipeline_revision": "topology_evidence_v06",
+    "split_metadata_migrated": false
+  }
+]

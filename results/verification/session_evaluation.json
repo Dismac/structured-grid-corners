@@ -1,0 +1,232 @@
+{
+  "checkpoint": "checkpoints/best.pt",
+  "checkpoint_sha256": "c65d0c91f3d4fb5d9f178b97638fe0bc15bfd9f546b1dbbc74827f4be953fef2",
+  "checkpoint_epoch": 1,
+  "pipeline_revision": "topology_evidence_v06",
+  "model_config": {
+    "feature_channels": 32,
+    "token_dim": 64,
+    "attention_heads": 2,
+    "backbone_max_side": 1280,
+    "point_patch_size": 21,
+    "line_patch_width": 5,
+    "line_patch_length": 41,
+    "max_offset_px": 10.0,
+    "roi_candidates_per_level": 2,
+    "coarse_head": "heatmap_grid",
+    "heatmap_sigma": 1.0,
+    "heatmap_peak_threshold": 0.05,
+    "heatmap_max_peaks": 256,
+    "heatmap_seed_cells": 24,
+    "heatmap_fit_iterations": 3,
+    "heatmap_min_support": 0.25,
+    "heatmap_roi_loss_weight": 0.1,
+    "grid_update_cell_limit": 0.25,
+    "board_aware": true,
+    "board_gate_floor": 0.15,
+    "board_mask_reject_threshold": 0.05,
+    "board_hypotheses": 8,
+    "board_preselection_limit": 64,
+    "board_refit_limit": 16,
+    "board_allow_stride_two": true,
+    "board_dedup_radius": 0.38,
+    "board_mask_score_weight": 1.0,
+    "board_rank_score_weight": 0.25,
+    "board_ambiguity_margin": 0.02,
+    "board_origin_separation": 0.5,
+    "board_min_extent_iou": 0.2,
+    "board_final_iou_drop": 0.15,
+    "board_mask_loss_weight": 0.5,
+    "board_candidate_loss_weight": 0.25,
+    "board_origin_search": true,
+    "board_origin_radius": 1,
+    "board_origin_diversity": 0.3,
+    "board_origin_rank_chunk": 32,
+    "line_aware": true,
+    "line_score_weight": 0.8,
+    "line_intersection_weight": 0.5,
+    "line_min_axis_score": 0.025,
+    "line_recovery_target": 0.65,
+    "line_weak_peak_floor": 0.005,
+    "line_weak_support": 0.08,
+    "line_intersection_threshold": 0.65,
+    "line_map_loss_weight": 0.35,
+    "line_direction_loss_weight": 0.1,
+    "line_peak_recall_weight": 0.2,
+    "coarse_roi_size": 32,
+    "coarse_roi_max_size": 64,
+    "coarse_samples_per_cell": 4,
+    "coarse_roi_samples_per_bin": 2,
+    "coarse_roi_margin": 0.1,
+    "coarse_match_layers": 2,
+    "coarse_match_topk": 3,
+    "coarse_fit_iterations": 2,
+    "refinement_head": "geometry",
+    "refinement_prior_min": 0.001,
+    "refinement_prior_max": 0.25,
+    "refinement_prior_init": 0.02,
+    "refinement_gradient_scale": 0.05,
+    "refinement_collinear_weight": 0.1,
+    "refinement_step_weight": 0.05,
+    "refinement_weight_sigma": 1.5,
+    "refinement_weight_loss": 0.05,
+    "refinement_prior_loss": 0.01,
+    "topology_aware": true,
+    "evidence_aware": true,
+    "topology_neighbors": 8,
+    "topology_edge_threshold": 0.55,
+    "topology_score_weight": 0.6,
+    "topology_quota": 8,
+    "topology_loss_weight": 0.35,
+    "evidence_loss_weight": 0.15
+  },
+  "device": "cpu",
+  "sessions": {
+    "synthetic": {
+      "name": "synthetic",
+      "status": "ok",
+      "num_images": 30,
+      "num_eligible_views": 30,
+      "num_calibration_views": 30,
+      "image_size": [
+        1280,
+        1024
+      ],
+      "inner_pattern_size": [
+        10,
+        6
+      ],
+      "distortion_model": "brown5",
+      "camera_matrix": [
+        [
+          2749.7720536185834,
+          0.0,
+          640.1002934134086
+        ],
+        [
+          0.0,
+          2749.6917048542514,
+          516.4339419986068
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion_coefficients": [
+        0.001498452344243917,
+        -0.04461335918714594,
+        0.00024417421524760706,
+        -0.00011087163859402787,
+        0.7881816658212576
+      ],
+      "rms_reprojection_error_px": 0.05602070603224496,
+      "reprojection_error": {
+        "num_points": 1800,
+        "mean_px": 0.04869066960299588,
+        "rms_px": 0.05602061418580519,
+        "median_px": 0.04290764972044209,
+        "p95_px": 0.10119794468447375,
+        "max_px": 0.221996408812048
+      },
+      "intrinsic_error": {
+        "fx": {
+          "estimated_px": 2749.7720536185834,
+          "ground_truth_px": 2750.0,
+          "signed_error_px": -0.22794638141658652,
+          "absolute_error_px": 0.22794638141658652,
+          "absolute_relative_error": 8.28895932423951e-05,
+          "absolute_relative_error_percent": 0.008288959324239509
+        },
+        "fy": {
+          "estimated_px": 2749.6917048542514,
+          "ground_truth_px": 2750.0,
+          "signed_error_px": -0.30829514574861605,
+          "absolute_error_px": 0.30829514574861605,
+          "absolute_relative_error": 0.00011210732572676948,
+          "absolute_relative_error_percent": 0.011210732572676949
+        },
+        "cx": {
+          "estimated_px": 640.1002934134086,
+          "ground_truth_px": 640.0,
+          "signed_error_px": 0.10029341340862175,
+          "absolute_error_px": 0.10029341340862175
+        },
+        "cy": {
+          "estimated_px": 516.4339419986068,
+          "ground_truth_px": 512.0,
+          "signed_error_px": 4.43394199860677,
+          "absolute_error_px": 4.43394199860677
+        }
+      },
+      "corner_error_all_views": {
+        "num_points": 1800,
+        "mean_px": 0.1357836817439157,
+        "rms_px": 0.14933065955018596,
+        "median_px": 0.13835650097303748,
+        "p95_px": 0.23632728057704575,
+        "max_px": 0.40007854989542807
+      },
+      "corner_error_calibration_views": {
+        "num_points": 1800,
+        "mean_px": 0.1357836817439157,
+        "rms_px": 0.14933065955018596,
+        "median_px": 0.13835650097303748,
+        "p95_px": 0.23632728057704575,
+        "max_px": 0.40007854989542807
+      },
+      "corner_error_policy": "Visible, in-image ground-truth corners; minimum of four row/column flips for scoring only"
+    },
+    "real": {
+      "name": "real",
+      "status": "ok",
+      "num_images": 24,
+      "num_eligible_views": 24,
+      "num_calibration_views": 24,
+      "image_size": [
+        640,
+        512
+      ],
+      "inner_pattern_size": [
+        11,
+        8
+      ],
+      "distortion_model": "brown5",
+      "camera_matrix": [
+        [
+          4213.401404016148,
+          0.0,
+          214.8292031096734
+        ],
+        [
+          0.0,
+          4226.9701105469885,
+          286.7554920604156
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "distortion_coefficients": [
+        0.574916077118395,
+        38.67608125163939,
+        0.011418400176553543,
+        -0.01042142859441452,
+        0.2356573252243093
+      ],
+      "rms_reprojection_error_px": 0.23622447386662587,
+      "reprojection_error": {
+        "num_points": 2112,
+        "mean_px": 0.18011380358873438,
+        "rms_px": 0.2362245722217566,
+        "median_px": 0.13593789626377084,
+        "p95_px": 0.449899974474577,
+        "max_px": 1.5940927342664402
+      },
+      "intrinsic_error": null
+    }
+  }
+}

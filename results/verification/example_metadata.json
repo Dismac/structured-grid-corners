@@ -1,0 +1,14 @@
+[
+  {
+    "file": "example_synthetic_session/ground_truth.json",
+    "before_sha256": "2dc022b806d72062380de99329491d4751d199c9bac885b8d7952e1036bda815",
+    "after_sha256": "4d0949c52d9c2ee747a6db23cff2ccb5442e012affe67072e5cc0737dbcd601a",
+    "change": "Only local filesystem path strings normalized"
+  },
+  {
+    "file": "example_synthetic_session/sessions.json",
+    "before_sha256": "a64cf0b78ef34ac06c20b3f19271ba9daf0deef82446a30dc732399af93e8c2f",
+    "after_sha256": "48d06fd98f763186f1ce73edb81a00b40e833239ba24dcf331c423a8dd1dc983",
+    "change": "Only local filesystem path strings normalized"
+  }
+]

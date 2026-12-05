@@ -1,0 +1,9 @@
+{
+  "model": "v0.6",
+  "checkpoint_epoch": 1,
+  "parameters": 199943,
+  "train_records": 6000,
+  "val_records": 1500,
+  "forward_finite": true,
+  "textures_present": 4
+}

@@ -1,0 +1,8 @@
+{
+  "records": 7500,
+  "train": 6000,
+  "val": 1500,
+  "disjoint_geometry_groups": true,
+  "historical_membership_and_order_preserved": true,
+  "identity_scheme": "annotation_content_v1"
+}

@@ -1,0 +1,346 @@
+{
+  "files": [
+    {
+      "source": "v0.6/requirements.txt",
+      "path": "requirements.txt",
+      "source_sha256": "ad1d9dbbaa39c0086eac7d54b034db2dd0e1a17f4ef0fdb3cff3b5cc143ecb44",
+      "released_sha256": "04ad8deacaa7e585198e741ffb4cf706668cb0edde684f72c9ef3071c97cb127"
+    },
+    {
+      "source": "v0.6/initialization.pt",
+      "path": "checkpoints/initialization.pt",
+      "source_sha256": "cfaa067691f808b6f4218f3e8bb12096ebf7efa321a75626b6229124c3bcbe24",
+      "released_sha256": "1f64ab4ea4a1fbaef16f9810f9b00bf2942616fed936b48f16726d8e384bcf3e"
+    },
+    {
+      "source": "v0.6/train.py",
+      "path": "train.py",
+      "source_sha256": "16882cdbc6b570aa441f8d93b92c38d18239717baa792c904597ba8c1b40ecd5",
+      "released_sha256": "16882cdbc6b570aa441f8d93b92c38d18239717baa792c904597ba8c1b40ecd5"
+    },
+    {
+      "source": "v0.6/predict.py",
+      "path": "predict.py",
+      "source_sha256": "5efdb1c746d48c67db3aac4fb35e9eb5502631d1cb569efd93294fbb2e786b6b",
+      "released_sha256": "a179f1db3e622bab1a0fe0d85cc9770ddc978214121eba053cbc9a0c4b76beb1"
+    },
+    {
+      "source": "v0.6/evaluate.py",
+      "path": "evaluate.py",
+      "source_sha256": "65fe14f1455a6d31b480f805e88cbaab28a6529e803a0454db541b43db4b26b0",
+      "released_sha256": "fc88bd066957344c5ef3ff8400ca5c8008cc67154cc33a0c979d590ddb3d0ad2"
+    },
+    {
+      "source": "v0.6/configs/split_combined_7500.json",
+      "path": "configs/split_combined_7500.json",
+      "source_sha256": "8f104b79fc6315e7604d8e7f871ba845ba42e7fc0e694eae6aac7bf4203ab14d",
+      "released_sha256": "53d7002c5d470bff8cb8a7ae0f656b3a1da051fc3f94ae9cc2a6d296e606f8bf"
+    },
+    {
+      "source": "v0.6/configs/train.json",
+      "path": "configs/train.json",
+      "source_sha256": "a20794f5b30ffa0e9a8cc24704dc151f2401174f0c9ecfa01ee9440f86ab75bb",
+      "released_sha256": "d926126b7b012b7568ef1e346ee91649e489e9c5838a6ea9ed1baa0a9158bb7b"
+    },
+    {
+      "source": "v0.6/gridcorner/image_io.py",
+      "path": "gridcorner/image_io.py",
+      "source_sha256": "fe4de57d32ac08cb655c2af2d456e85679fe55833b5a46be77917bf200a3dbd1",
+      "released_sha256": "fe4de57d32ac08cb655c2af2d456e85679fe55833b5a46be77917bf200a3dbd1"
+    },
+    {
+      "source": "v0.6/gridcorner/line_grid.py",
+      "path": "gridcorner/line_grid.py",
+      "source_sha256": "443edec2f05a70c9a4b872c4688d0491680d3447e4c57cf7c85c395e94aeb09f",
+      "released_sha256": "443edec2f05a70c9a4b872c4688d0491680d3447e4c57cf7c85c395e94aeb09f"
+    },
+    {
+      "source": "v0.6/gridcorner/line_prior.py",
+      "path": "gridcorner/line_prior.py",
+      "source_sha256": "f1750a0ae3fa6f88e0e94aa7455f65cc833f0ec96c3e99b20873a0ea3d09a1b5",
+      "released_sha256": "f1750a0ae3fa6f88e0e94aa7455f65cc833f0ec96c3e99b20873a0ea3d09a1b5"
+    },
+    {
+      "source": "v0.6/gridcorner/coarse.py",
+      "path": "gridcorner/coarse.py",
+      "source_sha256": "94f3685056f306aae127a8673c1ddda0aa832f937925228499d1740427b0080c",
+      "released_sha256": "94f3685056f306aae127a8673c1ddda0aa832f937925228499d1740427b0080c"
+    },
+    {
+      "source": "v0.6/gridcorner/heatmap.py",
+      "path": "gridcorner/heatmap.py",
+      "source_sha256": "909c5b9ef1cf303ddfd20d19a9e9d6f9c44e3516ae2a4858ab2aa30a3dcc4f5c",
+      "released_sha256": "909c5b9ef1cf303ddfd20d19a9e9d6f9c44e3516ae2a4858ab2aa30a3dcc4f5c"
+    },
+    {
+      "source": "v0.6/gridcorner/geometry.py",
+      "path": "gridcorner/geometry.py",
+      "source_sha256": "9998db1893c84bc4a8731ce6cd13447e0bfff4279d938b29d9ffe9c517065cdf",
+      "released_sha256": "9998db1893c84bc4a8731ce6cd13447e0bfff4279d938b29d9ffe9c517065cdf"
+    },
+    {
+      "source": "v0.6/gridcorner/model.py",
+      "path": "gridcorner/model.py",
+      "source_sha256": "61e86d89d9ef0ba8e6f5ddbc364b187cdb7669afc78a38660381f1f351492c72",
+      "released_sha256": "61e86d89d9ef0ba8e6f5ddbc364b187cdb7669afc78a38660381f1f351492c72"
+    },
+    {
+      "source": "v0.6/gridcorner/evidence.py",
+      "path": "gridcorner/evidence.py",
+      "source_sha256": "ab6524981e48e191c768bf23dde06bf195398f7ff5fe6822235b928753bf8a62",
+      "released_sha256": "ab6524981e48e191c768bf23dde06bf195398f7ff5fe6822235b928753bf8a62"
+    },
+    {
+      "source": "v0.6/gridcorner/training.py",
+      "path": "gridcorner/training.py",
+      "source_sha256": "149028f2240c6baf1fb291b416276f19c69d0da11c1a167a4e6eb497549c7041",
+      "released_sha256": "d676d40f66662a13dc3f62fddba438e0c478f496d3741ad0928f09982bf0a4e3"
+    },
+    {
+      "source": "v0.6/gridcorner/runtime.py",
+      "path": "gridcorner/runtime.py",
+      "source_sha256": "3c8f5d43cf5d0397abcd2c76ada906514e50de20e25de40d11c086b10a11d858",
+      "released_sha256": "3c8f5d43cf5d0397abcd2c76ada906514e50de20e25de40d11c086b10a11d858"
+    },
+    {
+      "source": "v0.6/gridcorner/board_grid.py",
+      "path": "gridcorner/board_grid.py",
+      "source_sha256": "f97c0cc6e2748a790a4b7a1e2f6d63f3145fb8f3dff9dbcb6011f45dd2fe25f2",
+      "released_sha256": "f97c0cc6e2748a790a4b7a1e2f6d63f3145fb8f3dff9dbcb6011f45dd2fe25f2"
+    },
+    {
+      "source": "v0.6/gridcorner/origin_search.py",
+      "path": "gridcorner/origin_search.py",
+      "source_sha256": "7fe8c9aea39b0543dd4ca9cffe4308caeeaf6fefae43eb6edd1e53c95cd168b1",
+      "released_sha256": "7fe8c9aea39b0543dd4ca9cffe4308caeeaf6fefae43eb6edd1e53c95cd168b1"
+    },
+    {
+      "source": "v0.6/gridcorner/evaluation.py",
+      "path": "gridcorner/evaluation.py",
+      "source_sha256": "e5fc57f07bc9375f2838d5fded6c2e127a39e11a1fc25983eadd9f7e202e5613",
+      "released_sha256": "e5fc57f07bc9375f2838d5fded6c2e127a39e11a1fc25983eadd9f7e202e5613"
+    },
+    {
+      "source": "v0.6/gridcorner/board_head.py",
+      "path": "gridcorner/board_head.py",
+      "source_sha256": "896a2a70a023204dad00b10cbbf8788a4e649429c8b94bb029da67819fed7a3f",
+      "released_sha256": "896a2a70a023204dad00b10cbbf8788a4e649429c8b94bb029da67819fed7a3f"
+    },
+    {
+      "source": "v0.6/gridcorner/refinement.py",
+      "path": "gridcorner/refinement.py",
+      "source_sha256": "1e5a55b11285141c6154bfd7872161ed8aac615a9c62738c36739843e7aadeee",
+      "released_sha256": "1e5a55b11285141c6154bfd7872161ed8aac615a9c62738c36739843e7aadeee"
+    },
+    {
+      "source": "v0.6/gridcorner/losses.py",
+      "path": "gridcorner/losses.py",
+      "source_sha256": "67740101d94d3224a23085a087d2cdbe57296cd3e269fecc3cc6b0bb0bc6af04",
+      "released_sha256": "67740101d94d3224a23085a087d2cdbe57296cd3e269fecc3cc6b0bb0bc6af04"
+    },
+    {
+      "source": "v0.6/gridcorner/data.py",
+      "path": "gridcorner/data.py",
+      "source_sha256": "588178deb57664c62f48ecea4facac6ebc4f6a4199b63f2dbecf35cb90e1399c",
+      "released_sha256": "d623d370036e45ba7ee124c585fdb4cebd5cd9bf0667104890ce58aa86a5060a"
+    },
+    {
+      "source": "v0.6/gridcorner/topology.py",
+      "path": "gridcorner/topology.py",
+      "source_sha256": "583c1326dd87e8cd3baa0a34ec5f825c09564dfcf9359efc445093d44b8a4afa",
+      "released_sha256": "583c1326dd87e8cd3baa0a34ec5f825c09564dfcf9359efc445093d44b8a4afa"
+    },
+    {
+      "source": "v0.6/gridcorner/__init__.py",
+      "path": "gridcorner/__init__.py",
+      "source_sha256": "613826700bb3eee1249c7610b61ee09c8a6f0c3a626407757555260cb596d02c",
+      "released_sha256": "613826700bb3eee1249c7610b61ee09c8a6f0c3a626407757555260cb596d02c"
+    },
+    {
+      "source": "v0.6/runs/train_combined_20ep_bs16/split_manifest.json",
+      "path": "results/training/split_manifest.json",
+      "source_sha256": "0f81827d9e0109f138d0c5a46faa6c56c5b8b4961a5e0b17e8096c9d0ad7e096",
+      "released_sha256": "53ecc93fb2317447285faff48cc2ed816baa61defa06b198e58eff9f8a4acb32"
+    },
+    {
+      "source": "v0.6/runs/train_combined_20ep_bs16/initialization.json",
+      "path": "results/training/initialization.json",
+      "source_sha256": "3910d464d594a64238fd1100d30fe79e1f90e2842aa9d722e5a6ea8512526b52",
+      "released_sha256": "09ce96af042319c6baa21c8a177e8d92c5bd441c4b2282f50b1f1aecb6e09d03"
+    },
+    {
+      "source": "v0.6/runs/train_combined_20ep_bs16/best.pt",
+      "path": "checkpoints/best.pt",
+      "source_sha256": "1fafa8a1c6539485a9669da86f7167926935a24b82d6912f27204e7ce413e2ad",
+      "released_sha256": "c65d0c91f3d4fb5d9f178b97638fe0bc15bfd9f546b1dbbc74827f4be953fef2"
+    },
+    {
+      "source": "v0.6/runs/train_combined_20ep_bs16/history.json",
+      "path": "results/training/history.json",
+      "source_sha256": "94af014e21a91a8a138e248199a14908f45c1cc6ade86274a848445a162f7182",
+      "released_sha256": "b92a971b23d84c72838ba198b6624fe8b759f3afa2bbab16c241604b5a98f7bd"
+    },
+    {
+      "source": "v0.6/runs/train_combined_20ep_bs16/train_config.json",
+      "path": "results/training/train_config.json",
+      "source_sha256": "9a827f9573e83233f9759ebcca9b34647e987d68fe55daf1943d4ded4fd06861",
+      "released_sha256": "0e4478ed82bd060fdcf836670edc9f77f3161abad34399b9a67ed4098375a896"
+    },
+    {
+      "source": "v0.6/runs/train_combined_20ep_bs16/model_config.json",
+      "path": "results/training/model_config.json",
+      "source_sha256": "951a9291e2bba2291a441fe047c5f50d1bb36a20c8d5c03ba1e9e611ea90b54b",
+      "released_sha256": "9f42c685138410b80641a4265a0f194e8b9b4c5ceb6012e97c6b1cdcefdc6739"
+    },
+    {
+      "source": "v0.6/runs/train_combined_20ep_bs16/environment.json",
+      "path": "results/training/environment.json",
+      "source_sha256": "4575237130478d220e506885855f7d2fd0cf444596a4258bb4d5bbe898fdbf31",
+      "released_sha256": "0a2ff933513f0a356741fd4034f90fcf482e69dfe1ea890b7200f4fe2fd7c4a0"
+    },
+    {
+      "source": "v0.6/runs/train_combined_20ep_bs16/optimizer_groups.json",
+      "path": "results/training/optimizer_groups.json",
+      "source_sha256": "6818ccb612d1454931fc96684d6d5d2dc646e5de69c999b3c19dd5cdb86624c7",
+      "released_sha256": "faf01e6d0603ce8902f8256545e4859d0204b21588c1853a6322e40518ab2faf"
+    },
+    {
+      "source": "datagen/run_noise_defocus_50sessions.sh",
+      "path": "datagen/run_noise_defocus_50sessions.sh",
+      "source_sha256": "ac987bb75b41b827ebdc1de48c0aa8ae2a04324960e1972848bbe8ab20848c12",
+      "released_sha256": "0cffa2b4ae5ea95c5c07df8d198a84c16d9a8a6df1f714418d91ab2198dfa89c"
+    },
+    {
+      "source": "datagen/test_extreme_defocus_config.py",
+      "path": "datagen/test_extreme_defocus_config.py",
+      "source_sha256": "8fce18896148fa3a60d78d800f927e03885a6e604db1e8253c5ff9c710dbcba5",
+      "released_sha256": "8fce18896148fa3a60d78d800f927e03885a6e604db1e8253c5ff9c710dbcba5"
+    },
+    {
+      "source": "datagen/session_pose_plan.py",
+      "path": "datagen/session_pose_plan.py",
+      "source_sha256": "16dee7bd83dc8a926dc702595b521d2e9e1988fc02b54100400d0b15f0aafc77",
+      "released_sha256": "16dee7bd83dc8a926dc702595b521d2e9e1988fc02b54100400d0b15f0aafc77"
+    },
+    {
+      "source": "datagen/board_material_profile.py",
+      "path": "datagen/board_material_profile.py",
+      "source_sha256": "a4dfb60912b6a9cbc0d0d3c97e073bb972c1e98f146d10116c7bd4e400b8b66e",
+      "released_sha256": "a4dfb60912b6a9cbc0d0d3c97e073bb972c1e98f146d10116c7bd4e400b8b66e"
+    },
+    {
+      "source": "datagen/datagen_runtime.py",
+      "path": "datagen/datagen_runtime.py",
+      "source_sha256": "398997b0cb7e8ffe61600d7135d7d1e26e2ec8d40df87c38d6898d42744b6ab3",
+      "released_sha256": "c368d3da6b4ecb78d6698993e381aa68ffe9c3dc7e21c2a663102611258e95a0"
+    },
+    {
+      "source": "datagen/shared_batch_plan.py",
+      "path": "datagen/shared_batch_plan.py",
+      "source_sha256": "4f1d6872b1237f7dba9359f997d1b81097189f499df2cb143ffb68a70caff317",
+      "released_sha256": "4f1d6872b1237f7dba9359f997d1b81097189f499df2cb143ffb68a70caff317"
+    },
+    {
+      "source": "datagen/session_format.py",
+      "path": "datagen/session_format.py",
+      "source_sha256": "84160ef44c2db56c81ef547aa491a192df0e1ba342eee37c9f891f3e56aa0920",
+      "released_sha256": "84160ef44c2db56c81ef547aa491a192df0e1ba342eee37c9f891f3e56aa0920"
+    },
+    {
+      "source": "datagen/test_extreme_defocus_cli.py",
+      "path": "datagen/test_extreme_defocus_cli.py",
+      "source_sha256": "3afab249525f59afbb7ced336456aaa4ff90339e829371981859ab457d165c35",
+      "released_sha256": "3afab249525f59afbb7ced336456aaa4ff90339e829371981859ab457d165c35"
+    },
+    {
+      "source": "datagen/standalone_sensor_noise.py",
+      "path": "datagen/standalone_sensor_noise.py",
+      "source_sha256": "dd71dca06a027ff3cbeb9b268557d6770924414e6050893f17646394c7868286",
+      "released_sha256": "dd71dca06a027ff3cbeb9b268557d6770924414e6050893f17646394c7868286"
+    },
+    {
+      "source": "datagen/standalone_defocus_blur.py",
+      "path": "datagen/standalone_defocus_blur.py",
+      "source_sha256": "42ae2ec12531c368ceaf1bf556898327ee577f57534aeeb8bceb6f01efb8066b",
+      "released_sha256": "42ae2ec12531c368ceaf1bf556898327ee577f57534aeeb8bceb6f01efb8066b"
+    },
+    {
+      "source": "datagen/ir_like_postprocess.py",
+      "path": "datagen/ir_like_postprocess.py",
+      "source_sha256": "228b5bfa3255aee500f1afee872c7885b4065e499241e2b3b6f162ded65223ab",
+      "released_sha256": "228b5bfa3255aee500f1afee872c7885b4065e499241e2b3b6f162ded65223ab"
+    },
+    {
+      "source": "datagen/run_noise_defocus.py",
+      "path": "datagen/run_noise_defocus.py",
+      "source_sha256": "b836dcbb6ad48137025c5413f95234a9dc9ef2a1f330d4ad9f7222ea0bd153df",
+      "released_sha256": "88b33129adfda9ecddaa879882db87a3e0a1c7eb77ff9e9ff2f3af3f933d6d07"
+    },
+    {
+      "source": "datagen/extreme_defocus_config.py",
+      "path": "datagen/extreme_defocus_config.py",
+      "source_sha256": "21fe01e78f07f160c3c3902e3f992c960566637eec6ddad71f0d778135ec04aa",
+      "released_sha256": "21fe01e78f07f160c3c3902e3f992c960566637eec6ddad71f0d778135ec04aa"
+    },
+    {
+      "source": "datagen/standalone_full.py",
+      "path": "datagen/standalone_full.py",
+      "source_sha256": "53cb855eb249a07e2b0fec7ea3eeb645efcb4ccc96265de96d51550cc9660355",
+      "released_sha256": "53cb855eb249a07e2b0fec7ea3eeb645efcb4ccc96265de96d51550cc9660355"
+    },
+    {
+      "source": "datagen/verify_dataset.py",
+      "path": "datagen/verify_dataset.py",
+      "source_sha256": "1714589ae0197cdcd51c61564c4c017f9ae3ed3acce8619254fc59f7b66184ab",
+      "released_sha256": "1714589ae0197cdcd51c61564c4c017f9ae3ed3acce8619254fc59f7b66184ab"
+    },
+    {
+      "source": "datagen/noise_config.py",
+      "path": "datagen/noise_config.py",
+      "source_sha256": "3f4820ca236c574d753a6b6dee914e4ab031cc1079f7c3aa4c395601d18335a8",
+      "released_sha256": "3f4820ca236c574d753a6b6dee914e4ab031cc1079f7c3aa4c395601d18335a8"
+    },
+    {
+      "source": "datagen/test_datagen.py",
+      "path": "datagen/test_datagen.py",
+      "source_sha256": "9ef03da8f4decf32fcf768d3a6b265ae7e4d29027c9ebc18ef97ee7b5d089d61",
+      "released_sha256": "9ef03da8f4decf32fcf768d3a6b265ae7e4d29027c9ebc18ef97ee7b5d089d61"
+    },
+    {
+      "source": "datagen/textures/blue-wall-background.jpg",
+      "path": "datagen/textures/blue-wall-background.jpg",
+      "source_sha256": "9bd05a4ed326d5500ff2c4bf260d616bf7ac5b3eb877cb1c6a946b99ad25b8ad",
+      "released_sha256": "9bd05a4ed326d5500ff2c4bf260d616bf7ac5b3eb877cb1c6a946b99ad25b8ad"
+    },
+    {
+      "source": "datagen/textures/white-paper-background.jpg",
+      "path": "datagen/textures/white-paper-background.jpg",
+      "source_sha256": "f5decf55ab4dfe3fc3c70000016efacb9eac94abf762623099be14e6d8ccb484",
+      "released_sha256": "f5decf55ab4dfe3fc3c70000016efacb9eac94abf762623099be14e6d8ccb484"
+    },
+    {
+      "source": "datagen/textures/oak-wood-texture-design-background.jpg",
+      "path": "datagen/textures/oak-wood-texture-design-background.jpg",
+      "source_sha256": "cf2eda02900caa66938079325ed1357f0693a17b5f1b36b8592b10e85392305d",
+      "released_sha256": "cf2eda02900caa66938079325ed1357f0693a17b5f1b36b8592b10e85392305d"
+    },
+    {
+      "source": "datagen/textures/grunge-wall-texture.jpg",
+      "path": "datagen/textures/grunge-wall-texture.jpg",
+      "source_sha256": "cfcd4de141163cf2256b717b0320c95fbbf44c545dc997b90f5505ec47aae2f5",
+      "released_sha256": "cfcd4de141163cf2256b717b0320c95fbbf44c545dc997b90f5505ec47aae2f5"
+    }
+  ],
+  "original_inputs_unchanged": true,
+  "note": "Paths are relative to the source project and release respectively. No source Git history is included.",
+  "adapted_interfaces": [
+    "gridcorner/data.py",
+    "gridcorner/training.py (CLI help only)",
+    "predict.py",
+    "evaluate.py",
+    "configs/train.json",
+    "gridcorner/session_evaluation.py",
+    "tools/audit_release.py",
+    "configs/evaluate.json"
+  ]
+}

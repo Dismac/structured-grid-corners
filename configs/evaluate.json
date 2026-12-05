@@ -1,0 +1,19 @@
+{
+  "distortion_model": "brown5",
+  "min_views": 3,
+  "sessions": [
+    {
+      "name": "synthetic",
+      "input": "example_synthetic_session",
+      "ground_truth": "ground_truth.json"
+    },
+    {
+      "name": "real",
+      "input": "example_real_session",
+      "rows": 8,
+      "cols": 11,
+      "square_size": 1.0,
+      "square_size_unit": "board_square"
+    }
+  ]
+}

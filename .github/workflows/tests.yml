@@ -1,0 +1,30 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  cpu-tests:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: python -m pip install -e '.[datagen,verification]'
+      - name: Model tests
+        run: python -B -m unittest discover -s tests -v
+      - name: Data generation tests
+        run: python -B -m unittest discover -s datagen -p 'test_*.py' -v
+      - name: Check checkpoint and configuration
+        run: python -B tools/verify_release.py
+      - name: Audit release files
+        run: python -B tools/audit_release.py
